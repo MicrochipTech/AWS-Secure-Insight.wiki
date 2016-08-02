@@ -1,1 +1,31 @@
-##Test
+### Running the Demo
+
+1. Start the Insight on Things Desktop Application on your computer.
+- When the application starts it will look for a file name `.insight` in the Users home directory.
+  - This file contains the information that the app will use to access and authenticate you with AWS IoT
+  - If the `.insight` file is not found the application, it will take you to a screen to enter the credentials that you generated in the [Setting Up the AWS IoT Service for the Insight on Things Application](Setting Up the AWS IoT Service for the Insight on Things Application).
+  - Press the `Create New Thing` button to save the credentials into that file.
+  - Bellow is what the Insight on Things Desktop Application will start with if no credential are found.
+
+    ![No credentials found](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/documents/images)
+- If the `.insight` file is found, and has correct credentials in it, the application will default to the data screen and show the current status of the shadow registers.
+
+  ![Credentials found](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/documents/images)
+  - By using one of the demos listed in the [Introduction](Introduction) section you can change data on that device and see it on the Insight on Things Desktop Application
+  - You can also control the demo by change the status of the LED on this application
+- The credentials and the thing that the application is looking at can be changed at any time, by selecting `Thing -> Settings` from the application menu. This will take you to a screen that will load the current credentials and allow them to be updated.
+
+  ![Update Credentials](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/documents/images)
+  - Update any credentials and press the `Update Credentials` button to save the new credentials into the `.insight` file.
+
+---
+### Troubleshooting
+If you are having trouble connecting with AWS IoT and your thing, check to make sure that each of the issues bellow are resolved.
+
+#### Connection Issue
+- Check that you have a valid internet connection on your network/access point.
+- Ensure that port 443 is open on your network/access point.
+- Ensure that your AWS IoT service is setup properly.
+
+#### Credential Issue
+- The credentials are case sensitive.
