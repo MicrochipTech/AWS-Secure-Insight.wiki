@@ -23,3 +23,8 @@ The Linux application is designed to run on Debian based platforms, the most pop
   ```
     linux> /opt/aws-iot-zerp-touch-gui/aws-iot-zerp-touch-gui
   ```
+
+#### Windows Installation
+1. To install on Windows download the 'Insight Setup.exe' file and double click on the .exe to start the installer. This application uses a standard installer shown below:
+
+  ![Windows install](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/documents/images)
