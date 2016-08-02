@@ -2,4 +2,4 @@ In order to work with the AWS IoT Zero Touch GUI and Development tools, we need 
 - [AWS Create Account](http://aws.amazon.com/iot/)
 - Press __Create a Free Account__ button.
 
-![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/aws-setup-page-1.png)
+![AWS Create Account Account Page 1](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/aws-setup-page-1.png)
