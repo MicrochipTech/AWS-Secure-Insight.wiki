@@ -1,1 +1,1 @@
-##Init
+You will need to [download the latest version](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/software/AWS-IoT-Zero-Touch-GUI) of Insight on Things for your operating system.
