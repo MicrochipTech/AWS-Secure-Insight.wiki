@@ -21,10 +21,10 @@ The Linux application is designed to run on Debian based platforms, the most pop
 4. The application is located in the /opt/ directory. To run the application open a Terminal window and execute the following command:
 
   ```
-    linux> /opt/aws-iot-zerp-touch-gui/aws-iot-zerp-touch-gui
+    linux> /opt/aws-iot-zerp-touch-gui/aws-iot-zero-touch-gui
   ```
 
 #### Windows Installation
-1. To install on Windows download the 'aws-iot-zerp-touch-setup.exe' file and double click on the .exe to start the installer. This application uses a standard installer shown below:
+1. To install on Windows download the 'aws-iot-zero-touch-setup.exe' file and double click on the .exe to start the installer. This application uses a standard installer shown below:
 
   ![Windows install](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/documents/images)
