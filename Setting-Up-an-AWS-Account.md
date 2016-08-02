@@ -9,4 +9,4 @@ In order to work with the AWS IoT Zero Touch GUI and Development tools, we need 
 ![AWS Create Account Account Page 1](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/aws-setup-page-2.png)
 
 - Now is time to enter your login credentials. 
-  -Enter a “username”, your “e-mail address” (twice) and finally the “password” you want to use (twice)
+  - Enter a “username”, your “e-mail address” (twice) and finally the “password” you want to use (twice)
