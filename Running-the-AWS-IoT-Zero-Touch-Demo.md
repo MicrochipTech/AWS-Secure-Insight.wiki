@@ -7,7 +7,10 @@
 
 - __AWS Thing Name__: This is the name you sign to your End Node "The Thing"
 - __AWS End Point Address__: This will provide you're AWS Endpoint Address. This was assigned to you when you created your account. This can be obtained by following the next steps:
- - s
+ - Access your AWS account and go to AWS IoT
+  
+   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-IoT.png)
+
 
 - When the application starts it will look for a file name `.insight` in the Users home directory.
   - This file contains the information that the app will use to access and authenticate you with AWS IoT
