@@ -17,6 +17,8 @@
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning.png)
 
 4. Open your __AWS Zero Touch Secure Provisioning Kit__ and assemble it as shown below.
+5. Connect both your Root and Signer Dongles to your USB port.
+6. On the __Secure Insight on Things__ GUI press __SCAN CONNECTIONS BUTTON__. A list of connected devices should appear as shown in the image below. 
 
 
  
