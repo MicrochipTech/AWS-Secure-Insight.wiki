@@ -5,7 +5,7 @@
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Config.png)
 
-  -__AWS Thing Name__ 
+- __AWS Thing Name__ 
 
 - When the application starts it will look for a file name `.insight` in the Users home directory.
   - This file contains the information that the app will use to access and authenticate you with AWS IoT
