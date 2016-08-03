@@ -28,11 +28,12 @@
 
 6. On the __Secure Insight on Things__ GUI press __SCAN CONNECTIONS BUTTON__. A list of connected devices should appear as shown in the image below. 
 
-  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning2.png)
+  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
  
 7. On the top menu go to __View__ and press __Toggle DevTools__. A Window to the right will appear. Select __Console__.
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
+  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning4.png)
   
 
 
