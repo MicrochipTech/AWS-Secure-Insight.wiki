@@ -14,9 +14,10 @@
 - Press __Create New Thing__ Button.
 3. After you have setup your End Node "The Thing", the following window will appear
 
-  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI%20Provisioning.png)
+  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning.png)
 
-4. Open your 
+4. Open your __AWS Zero Touch Secure Provisioning Kit__ and assemble it as shown below.
+
 
  
 
