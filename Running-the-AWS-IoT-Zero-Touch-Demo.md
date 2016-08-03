@@ -30,7 +30,7 @@
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning2.png)
  
-
+7. On the top menu go to __View__ and press __Toggle DevTools__. A Window to the right will appear. Select __Console__.
 
 
   
