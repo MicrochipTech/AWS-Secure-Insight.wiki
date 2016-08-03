@@ -1,6 +1,10 @@
 ### Running the Demo
 
 1. Start the Insight on Things Desktop Application on your computer.
+- When the application starts it would open a window like the one shown below. 
+
+  ![GUI Configuration Window](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/documents/images/GUI-Config)
+
 - When the application starts it will look for a file name `.insight` in the Users home directory.
   - This file contains the information that the app will use to access and authenticate you with AWS IoT
   - If the `.insight` file is not found the application, it will take you to a screen to enter the credentials that you generated in the [Setting Up the AWS IoT Service for the Insight on Things Application](Setting Up the AWS IoT Service for the Insight on Things Application).
