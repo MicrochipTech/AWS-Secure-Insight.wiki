@@ -1,1 +1,6 @@
 The __AWS Zero Touch Secure Provisioning Platform__ is a development kit for AWS IoT applications. It uses ECC508A to establish a secure connection with AWS. This allows to remove any manipulation of keys and certificates by the user. 
+
+This user manual has the following section in order of importance
+
+1. Setting-Up your AWS Account
+2. 
