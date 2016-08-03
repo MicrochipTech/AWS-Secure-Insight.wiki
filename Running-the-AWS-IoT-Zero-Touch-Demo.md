@@ -11,6 +11,7 @@
 - __AWS Secret Access Key__: Place here your secret access key.
 - __WiFi SSID__: Enter your access point SSID.
 - __WiFi Password__: Enter your access point password.
+- Press __Create New Thing__ Button.
  
 
 
