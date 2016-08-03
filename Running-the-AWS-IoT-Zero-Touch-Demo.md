@@ -12,6 +12,12 @@
 - __WiFi SSID__: Enter your access point SSID.
 - __WiFi Password__: Enter your access point password.
 - Press __Create New Thing__ Button.
+3. After you have setup your End Node "The Thing" the following window will appear
+
+  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI%20Provisioning.png)
+
+
+
  
 
 
