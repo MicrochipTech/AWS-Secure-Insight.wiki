@@ -1,1 +1,1 @@
-The __AWS Zero Touch Secure Provisioning Platform__ is a development kit for AWS IoT applications.
+The __AWS Zero Touch Secure Provisioning Platform__ is a development kit for AWS IoT applications. It uses 
