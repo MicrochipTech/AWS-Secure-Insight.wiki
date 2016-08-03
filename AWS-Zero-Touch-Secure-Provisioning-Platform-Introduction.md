@@ -2,5 +2,5 @@ The __AWS Zero Touch Secure Provisioning Platform__ is a development kit for AWS
 
 This user manual has the following section in order of importance
 
-1. [Setting-Up your AWS Account]
+1. [Setting-Up your AWS Account](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/wiki/Setting-Up-an-AWS-Account)
 2. [Installing the __Secure Insight on Things__ GUI].
