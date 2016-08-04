@@ -11,6 +11,8 @@ In order to be "trusted" the identity of the ECC508A must be part of a bigger "c
 
 (*) The signer resides in Microchip secure manufacturing zone, but a "portable" signer has been included with the kit to simplify the initial setup.
 
+### Kit Signer vs. Production Signer ###
+
 The provisioning steps of the ECC508A - i.e. generating keys and programming the associated certificates - typically take place during the last manufacturing steps before leaving Microchip factory. Each device contains the necessary certificate uniquely related to the customer.
 
 In the context of the development kit, the ECC508A are pre-configured for AWS IoT operations, but customer specific certificates are unknown to Microchip at the time of shipment.
