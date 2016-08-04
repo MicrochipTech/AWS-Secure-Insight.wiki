@@ -1,4 +1,4 @@
-The __AWS Zero Touch Secure DevelopmentPlatform__ is a development kit for AWS IoT applications. It uses ECC508A to establish a secure connection with AWS. This allows to remove any manipulation of keys and certificates by the user. 
+The __AWS Zero Touch Secure Development Platform__ is a development kit for AWS IoT applications. It uses ECC508A to establish a secure connection with AWS. This allows to remove any manipulation of keys and certificates by the user. 
 
 This user manual has the following sections in order of importance
 
