@@ -4,7 +4,10 @@ The ECC508A is a CryptoAuthentication(tm) device which provides to the system
 - Hardware cryptographic accelerators
 - Tamper protections and hardware security mechanisms
 
-In essence, it is "anchoring" a trustable identity to the end node. This very identity is verified by AWS IoT upon each connection.
+In order to be "trusted" the identity of the ECC508A must be part of a bigger "chain of trust" that can be verified by AWS IoT
+
+![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Chain-of-trust.png)
+
 
 The provisioning steps of the ECC508A - i.e. generating keys and programming the associated certificates - typically take place during the last manufacturing steps before leaving Microchip factory. Each device contains the necessary certificate uniquely related to the customer.
 
@@ -13,7 +16,6 @@ In the context of the development kit, the ECC508A are pre-configured for AWS Io
 To that effect, is included along with the kit, tools that mimic the steps taking place on the ECC508A manufacturing line to personalize - or "provision"-  the specific identity.
 
 This step is only needed in the context of the kit and is entirely eliminated once in production.
-
 
 
 
