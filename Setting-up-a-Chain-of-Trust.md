@@ -21,7 +21,7 @@ To that effect, is included along with the kit, tools that mimic the steps takin
 
 This step is only needed in the context of the kit and is entirely eliminated once in production.
 
-### Steps to create the Chain of Trust ###
+### Steps to create the Chain of Trust with the Kit ###
 
 
 
