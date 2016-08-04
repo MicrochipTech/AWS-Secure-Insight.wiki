@@ -9,13 +9,13 @@ In order to be "trusted" the identity of the ECC508A must be part of a bigger "c
 ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Chain-of-trust.png)
 
 
-(*) The signer resides in Microchip secure manufacturing zone, but a "portable" signer has been included with the kit to simplify the initial setup.
+(*) The signer resides in Microchip secure manufacturing zone, but a "portable" signer in the form of a secure USB dongle has been included with the kit to simplify the initial setup.
 
 If you wonder why a Chain of Trust is needed in the first place, have a look at this section: [Why do we need a Chain of Trust?](Why do we need a Chain of Trust)
 
 ### Kit Signer vs. Production Signer ###
 
-The provisioning steps of the ECC508A - i.e. generating keys and programming the associated certificates - typically take place during the last manufacturing steps before leaving Microchip factory. Each device contains the necessary certificate uniquely related to the customer.
+The provisioning of the ECC508A - i.e. generating keys and programming the associated certificates - typically take place during the last manufacturing steps before leaving Microchip factory. Each device contains the necessary certificate uniquely related to the customer.
 
 In the context of the development kit, the ECC508A are pre-configured for AWS IoT operations, but customer specific certificates are unknown to Microchip at the time of shipment.
 
