@@ -25,6 +25,19 @@ This provisioning step is only needed in the context of the kit and is entirely 
 
 ### Steps to create the Chain of Trust with the Kit ###
 
+## The Root Certificate Authority ##
+
+The kit contains a USB dongle equipped with an ECC508A configured to be a Root Certificate Authority. I.e. with a self-signed certificate.
+This USB dongle contains the ultimate Root of Trust of the Application and is unique to this kit.
+It can obviously be used with an unlimited number of signers and end nodes.
+
+It is identified with a red sticker.
+
+-> Plug it in a USB port of the computer running the __Secure Insight GUI__
+
+## The Signer ##
+
+
 
 
 
