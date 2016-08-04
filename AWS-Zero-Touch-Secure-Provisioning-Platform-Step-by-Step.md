@@ -1,8 +1,8 @@
-### Understanding the different components of the Development Kit
----
-### Running the Demo
+### Using the AWS Zero Touch Secure Development Kit
 
-1. Start the Insight on Things Desktop Application on your computer.
+1. Start the __Secure Insight on Things__ desktop Application on your computer.
+ - The purpose of this GUI is to configure the AWS Zero Touch Development Kit.
+ 
 2. When the application starts it would open a window like the one shown below. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Config.png)
