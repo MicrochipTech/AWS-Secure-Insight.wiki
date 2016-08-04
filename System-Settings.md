@@ -2,10 +2,9 @@ One of the first step is to configure the system settings: SSID, WIFI password, 
 
 ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Execute-tip.png)
 
->1. Start the __Secure Insight on Things__ desktop Application on your computer.
-> - The purpose of this GUI is to configure the AWS Zero Touch Development Kit.
-> 
->2. When the application starts it would open a window like the one shown below. 
+>Start the __Secure Insight on Things__ desktop Application on your computer.
+
+When the application starts it would open a window like the one shown below. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Config.png)
 
@@ -17,11 +16,13 @@ One of the first step is to configure the system settings: SSID, WIFI password, 
 - __WiFi Password__: Enter your access point password.
 - Press __Create New Thing__ Button.
 
-3. After you have setup your End Node "The Thing", the following window will appear
+After you have setup your End Node "The Thing", the following window will appear
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning.png)
 
-4. Open your __AWS Zero Touch Secure Provisioning Kit__ and assemble it as shown below.
+![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Execute-tip.png)
+
+>Open your __AWS Zero Touch Secure Provisioning Kit__ and assemble it as shown below.
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
 
