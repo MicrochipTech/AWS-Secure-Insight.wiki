@@ -1,3 +1,5 @@
+### Understanding the different components of the Development Kit
+---
 ### Running the Demo
 
 1. Start the Insight on Things Desktop Application on your computer.
