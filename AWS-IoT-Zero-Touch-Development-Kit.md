@@ -1,4 +1,4 @@
-WWelcome to the AWS-IoT-Zero-Touch Development Kit wiki!
+Welcome to the AWS-IoT-Zero-Touch Development Kit wiki!
 
 You will find here a set of resources for the AWS IoT Zero Touch Provisioning development kit.
 
