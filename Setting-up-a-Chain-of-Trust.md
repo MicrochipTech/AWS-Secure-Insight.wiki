@@ -35,7 +35,7 @@ While the private key can't be extracted from the dongle, both the public key an
 
 The Root CA dongle is identified by a __red sticker__
 
-`_Plug it in a USB port of the computer running the __Secure Insight GUI___`
+_Plug it in a USB port of the computer running the __Secure Insight GUI___
 
 ## The Signer ##
 
