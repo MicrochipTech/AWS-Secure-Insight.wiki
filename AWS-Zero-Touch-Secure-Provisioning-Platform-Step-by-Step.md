@@ -10,9 +10,12 @@ The provisioning steps of the ECC508A - i.e. generating keys and programming the
 
 In the context of the development kit, the ECC508A are pre-configured for AWS IoT operations, but customer specific certificates are unknown to Microchip at the time of shipment.
 
-Therefore, we have included in the kit tools that mimic the steps taking place on the ECC508A manufacturing line to personalize or "provision" the specific identity.
+To that effect, is included along with the kit, tools that mimic the steps taking place on the ECC508A manufacturing line to personalize - or "provision"-  the specific identity.
 
-This step is only needed in the context of the kit and is totally eliminated once in production.
+This step is only needed in the context of the kit and is entirely eliminated once in production.
+
+
+
 
 
 
