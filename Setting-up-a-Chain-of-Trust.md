@@ -30,13 +30,14 @@ This provisioning step is only needed in the context of the kit and is entirely 
 The kit contains a USB dongle equipped with an ECC508A configured to be a Root Certificate Authority. I.e. with a self-signed certificate.
 This USB dongle contains the ultimate Root of Trust of the Application and is unique to this kit.
 It can obviously be used with an unlimited number of signers and end nodes.
+This device is locked and can't be modified. It contains a private and public key pair and a self-signed certificate.
+While the private key can't be extracted from the dongle, both the public key and the certificate can be read out by the __Secure Insight GUI__
 
-It is identified with a red sticker.
+The Root CA dongle is identified by a __red sticker__
 
--> Plug it in a USB port of the computer running the __Secure Insight GUI__
+** Plug it in a USB port of the computer running the __Secure Insight GUI__
 
 ## The Signer ##
-
 
 
 
