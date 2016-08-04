@@ -1,4 +1,4 @@
 [User Guide](User Guide)
 
 1. [AWS account setup](Setting Up an AWS Account)
-2. [Install Application GUI]()
+2. [Application GUI Installation]()
