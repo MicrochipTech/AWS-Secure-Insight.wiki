@@ -12,3 +12,4 @@ All along this user guide, _tips_ will be identified with the following nomencla
 1. [Setting-Up your AWS Account](Setting-Up-an-AWS-Account)
 2. [Installing the __Secure Insight on Things__ GUI](Installing-the-AWS-IoT-Zero-Touch-GUI)
 3. [Configure the System Settings](System Settings)
+4. [Create a Chain of Trust](Setting up a Chain of Trust)
