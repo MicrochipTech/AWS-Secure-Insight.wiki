@@ -7,7 +7,7 @@
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Config.png)
 
-- __AWS Thing Name__: This is the name you sign to your End Node "The Thing".
+- __AWS Thing Name__: This is the name you assign to your End Node "The Thing".
 - __AWS End Point Address__: This will provide you're AWS Endpoint Address to the GUI. This was assigned to you when you created your account. 
 - __AWS Access Key ID__: Place here the access key provided when you created your AWS Account.
 - __AWS Secret Access Key__: Place here your secret access key.
@@ -22,7 +22,9 @@
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
 
-5. Connect both your Root and Signer Dongles to your USB port.
+5. We have provided  as part of the __AWS Zero Touch Secure Development Kit__ a Root and Signer USB Modules.
+   - The purpose of the Root Module (containing an ECC508), is to __Sign__ the __Signer Certificate__.
+   - The purpose of the Signer Module (containing an ECC508), is to generate the provide the __Public Key__ needed to generate an .x509 certificate known as the __Signer Certificate__
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Root.png)
 
