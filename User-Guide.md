@@ -5,7 +5,7 @@ Please follow in details the steps in the following section. If an AWS IoT accou
 
 All along this user guide, _tips_ will be identified with the following nomenclature:
 
-![](https://github.com/MicrochipTech/AWS
+![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Tips.png)
 
 ###Step by step setup###
 
