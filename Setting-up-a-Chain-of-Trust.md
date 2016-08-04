@@ -11,6 +11,8 @@ In order to be "trusted" the identity of the ECC508A must be part of a bigger "c
 
 (*) The signer resides in Microchip secure manufacturing zone, but a "portable" signer in the form of a secure USB dongle has been included with the kit to simplify the initial setup.
 
+![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/tip.png)
+
 If you wonder why a Chain of Trust is needed in the first place, have a look at this section: [Why do we need a Chain of Trust?](Why do we need a Chain of Trust)
 
 ### Kit Signer vs. Production Signer ###
