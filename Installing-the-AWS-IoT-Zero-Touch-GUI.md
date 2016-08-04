@@ -1,4 +1,4 @@
-You will need to [download the latest version](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/software/AWS-IoT-Zero-Touch-GUI) of Insight on Things for your operating system.
+You will need to [download the latest version](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/tree/master/software/AWS-IoT-Zero-Touch-GUI) of the __Secure Insight on Things__ GUI for your operating system.
 
 ##### Mac OS X Installation
 
