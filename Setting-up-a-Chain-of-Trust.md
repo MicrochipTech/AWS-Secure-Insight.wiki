@@ -11,6 +11,8 @@ In order to be "trusted" the identity of the ECC508A must be part of a bigger "c
 
 (*) The signer resides in Microchip secure manufacturing zone, but a "portable" signer has been included with the kit to simplify the initial setup.
 
+If you wonder why a Chain of Trust is needed in the first place, have a look at this section: 
+
 ### Kit Signer vs. Production Signer ###
 
 The provisioning steps of the ECC508A - i.e. generating keys and programming the associated certificates - typically take place during the last manufacturing steps before leaving Microchip factory. Each device contains the necessary certificate uniquely related to the customer.
@@ -19,7 +21,7 @@ In the context of the development kit, the ECC508A are pre-configured for AWS Io
 
 To that effect, is included along with the kit, tools that mimic the steps taking place on the ECC508A manufacturing line to personalize - or "provision"-  the specific identity.
 
-This step is only needed in the context of the kit and is entirely eliminated once in production.
+This provisioning step is only needed in the context of the kit and is entirely eliminated once in production.
 
 ### Steps to create the Chain of Trust with the Kit ###
 
