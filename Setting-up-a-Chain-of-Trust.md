@@ -37,7 +37,7 @@ The Root CA dongle is identified by a __red sticker__
 
 ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Execute-tip.png)
 
-_Plug it in a USB port of the computer running the __Secure Insight GUI___
+     _Plug it in a USB port of the computer running the __Secure Insight GUI___
 
 ## The Signer ##
 
