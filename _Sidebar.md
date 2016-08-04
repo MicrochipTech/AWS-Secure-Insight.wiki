@@ -1,2 +1,2 @@
 [User Guide](User Guide)
-- [AWS Account](Setting Up an AWS Account)
+- [Set up and configure AWS account](Setting Up an AWS Account)
