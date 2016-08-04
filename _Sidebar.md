@@ -1,4 +1,4 @@
-[Wiki Home](AWS-IoT-Zero-Touch-Development-kit)
+[Wiki Home](Home)
 
 [User Guide](User Guide)
 - [AWS account setup](Setting Up an AWS Account)
