@@ -3,7 +3,11 @@ The __AWS Zero Touch Secure Development Platform__ is a development kit for AWS 
 In order to successfully get the end node to connect and register with AWS IoT, an AWS account must first be set up and correctly configured.
 Please follow in details the steps in the following section. If an AWS IoT account is already set up and Just-In-Time registration functions are already configured, you can skip to the next section [Installing the __Secure Insight on Things__ GUI](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/wiki/Installing-the-AWS-IoT-Zero-Touch-GUI)
 
-Step by step setup:
+All along this user guide, _tips_ will be identified with the following nomenclature:
+
+![](https://github.com/MicrochipTech/AWS
+
+###Step by step setup###
 
 1. [Setting-Up your AWS Account](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/wiki/Setting-Up-an-AWS-Account)
 2. [Installing the __Secure Insight on Things__ GUI](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/wiki/Installing-the-AWS-IoT-Zero-Touch-GUI)
