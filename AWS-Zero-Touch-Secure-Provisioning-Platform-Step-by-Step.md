@@ -1,3 +1,18 @@
+The development kit is equipped with a pre-configured ECC508A device which assists the end node microcontroller in establishing a secure session with AWS IoT (TLS session).
+The ECC508A is a CryptoAuthentication(tm) device which provides to the system
+- Keys and certificates stored securely
+- Hardware cryptographic accelerators
+- Tamper protections and hardware security mechanisms
+
+In essence, it is "anchoring" a trustable identity to the end node. This very identity is verified by AWS IoT upon each connection.
+
+The provisioning steps of the ECC508A - i.e. generating keys and programming the associated certificates - typically take place during the last manufacturing steps before leaving Microchip factory. Each device contains the necessary certificate uniquely related to the customer.
+In the context of the development kit, the ECC508A are pre-configured for AWS IoT operations, but customer specific certificates are unknown to Microchip at the time of shipment.
+Therefore, we have included in the kit tools that mimic the steps taking place on the ECC508A manufacturing line to personalize or "provision" the specific identity.
+This step is only needed in the context of the kit and is totally eliminated once in production.
+
+
+
 ### Using the AWS Zero Touch Secure Development Kit
 
 1. Start the __Secure Insight on Things__ desktop Application on your computer.
