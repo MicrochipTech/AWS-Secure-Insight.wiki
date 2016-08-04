@@ -9,5 +9,6 @@ All along this user guide, _tips_ will be identified with the following nomencla
 
 ###Step by step setup###
 
-1. [Setting-Up your AWS Account](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/wiki/Setting-Up-an-AWS-Account)
-2. [Installing the __Secure Insight on Things__ GUI](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/wiki/Installing-the-AWS-IoT-Zero-Touch-GUI)
+1. [Setting-Up your AWS Account](Setting-Up-an-AWS-Account)
+2. [Installing the __Secure Insight on Things__ GUI](Installing-the-AWS-IoT-Zero-Touch-GUI)
+3. [Configure the System Settings](System Settings)
