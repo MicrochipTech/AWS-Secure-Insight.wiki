@@ -23,8 +23,8 @@
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
 
 5. We have provided  as part of the __AWS Zero Touch Secure Development Kit__ a Root and Signer USB Modules.
-   - The purpose of the Root Module (containing an ECC508), is to __Sign__ the __Signer Certificate__.
-   - The purpose of the Signer Module (containing an ECC508), is to generate the provide the __Public Key__ needed to generate an .x509 certificate known as the __Signer Certificate__
+   - The purpose of the Root Module (containing an ECC508), is to __Sign__ the __Signer Certificate__ or __TBS Certificate.
+   - The purpose of the Signer Module (containing an ECC508), is to create and provide the __Public Key__ needed to generate an .x509 certificate known as the __Signer Certificate__ or __TBS Certificate__.
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Root.png)
 
