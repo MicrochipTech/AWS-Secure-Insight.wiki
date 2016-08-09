@@ -2,7 +2,7 @@ One of the first step is to configure the system settings: SSID, WIFI password, 
 
 ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Execute-tip.png)
 
->Start the __Secure Insight on Things__ desktop Application on your computer.
+>Start the __Insight__ desktop Application on your computer.
 
 When the application starts it would open a window like the one shown below. 
 
