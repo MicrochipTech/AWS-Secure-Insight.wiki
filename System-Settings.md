@@ -10,7 +10,7 @@ When the application starts it would open a window like the one shown below.
 
 >Populate the following fields:
 - __AWS Thing Name__: This is the name you assign to your End Node "The Thing".
-- __AWS End Point Address__: This will provide you're AWS Endpoint Address to the GUI. This was assigned to you when you created your account. 
+- __AWS End Point Address__: This will provide you're AWS Endpoint Address to the GUI. For example "us-west-2"
 - __AWS Access Key ID__: Place here the access key provided when you created your AWS Account.
 - __AWS Secret Access Key__: Place here your secret access key.
 - __WiFi SSID__: Enter your access point SSID.
