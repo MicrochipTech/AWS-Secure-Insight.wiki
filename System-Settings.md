@@ -105,6 +105,7 @@ To access this mode
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 
 >Go to View menu in the Secure Insight on Things GUI.
+
 >Press the __Thing Shadow__ option. The following window should appear.
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/ShadowView.png)
