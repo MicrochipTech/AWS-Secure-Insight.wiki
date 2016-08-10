@@ -78,6 +78,9 @@ This will do the following:
 - The Root Module will sign the Signers Certificate.
 - Registration code will be obtained from AWS.
 - Signer and Verification Certificate will be registered in to AWS.
+- To verify or Signer's Certificate Registration you can access your AWS account, under AWS IoT. You will find that your certificate has been added, as it is shown below.
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/BYOC_Registration.png) 
  
 > The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
 
