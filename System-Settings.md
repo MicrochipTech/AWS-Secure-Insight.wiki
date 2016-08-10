@@ -98,16 +98,13 @@ This will do the following:
 
 ---
 
-### Using Shadow View to interact with AWS Thing through AWS IoT service
- 
+### Using Shadow View to interact with AWS Thing 
+
+To access this mode 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
->Press the __PREPARE AWS THING__ button on the __Secure Insight on Things Setup__
-This will do the following:
-- The __Thing__ will generate a certificate
-- The Signer Module will Sign the __Thing's__ certificate
-- A TLS session is stablished using the __Thing's__ __ECC508__
-- JITR takes place
-- __AWS Thing__ has been registered 
+
+>Go to View menu in the Secure Insight on Things GUI
+>Press the __Thing Shadow__ option
 
 > The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
 
