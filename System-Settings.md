@@ -96,7 +96,7 @@ This will do the following:
 - A TLS session is stablished using the __Thing's__ __ECC508__
 - JITR takes place
 - __AWS Thing__ has been registered 
-- To verify your AWS Thing Registration through JITR you can access your AWS account, under AWS IoT. You will find that your thing's certificate has been added, as it is shown below.
+- To verify your AWS Thing Registration through JITR you can access your AWS account, under AWS IoT. You will find that your AWS Thing's certificate has been added, as it is shown below.
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/JIT_Registration.png)
 
