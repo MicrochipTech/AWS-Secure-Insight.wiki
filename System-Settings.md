@@ -26,9 +26,8 @@ After you have setup your End Node "The Thing", the following window will appear
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
 
-5. We have provided  as part of the __AWS Zero Touch Secure Development Kit__ a Root USB Module (Red Label) and Signer USB Module (Green Label).
-   - The purpose of the Root Module (containing an ECC508), is to __Sign__ the __Signer Certificate__ or __TBS Certificate.
-   - The purpose of the Signer Module (containing an ECC508), is to create and provide the __Public Key__ needed to generate an .x509 certificate known as the __Signer Certificate__ or __TBS Certificate__.
+5. The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped with an ECC508 configured as a Root Certificate Authority (Red Label) and Signer USB dongle (Green Label). For more information about the use of a Root Certificate Authority and a Signer click [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Setting%20up%20a%20Chain%20of%20Trust).
+
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Root.png)
 
