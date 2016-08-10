@@ -29,9 +29,7 @@ The __Secure Insight on Things__ menu that provide the following options
 - View
   - Thing Shadow: Provides control switches and report buttons that will interact with the AWS "Thing" once it's registered and connected to AWS IoT
   - Reload: It enables the capability of reloading the Insight on Things application.
-  - Toggle DevTools: It will enable the information console and debugging window for the __Insight on Things__ application. 
-   
-
+  - Toggle DevTools: It will enable the developer window
 >Open your __AWS Zero Touch Secure Provisioning Kit__ and assemble it as shown below.
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
@@ -53,7 +51,7 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
  
->On the top menu go to __View__ and press __Toggle DevTools__. A Window to the right will appear. 
+>On the top menu go to __View__ and press __Toggle DevTools__. The Developer window will appear to the right. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning2.png)
 
