@@ -101,6 +101,7 @@ This will do the following:
 ### Using Shadow View to interact with AWS Thing 
 
 To access this mode 
+
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 
 >Go to View menu in the Secure Insight on Things GUI
