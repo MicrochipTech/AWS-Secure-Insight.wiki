@@ -33,7 +33,14 @@ After you have setup your End Node "The Thing", the following window will appear
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Signer.png)
 
-6. On the __Secure Insight on Things__ GUI press __SCAN CONNECTIONS BUTTON__. A list of connected devices should appear as shown in the image below. 
+6. Connect the Root and Signer USB dongle to your computer. 
+
+7. Connect the G55 setup to your computer using the __Target USB Connector__, like shown in the figure below.
+
+  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/g55-setup.png)
+
+
+On the __Secure Insight on Things__ GUI press __SCAN CONNECTIONS BUTTON__. A list of connected devices should appear as shown in the image below. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
  
