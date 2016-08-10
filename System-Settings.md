@@ -72,7 +72,7 @@ The empowerment that allows the AWS __BYOC__ and __JITR__ features to function w
 ### Registering Your Signer into AWS by using BYOC
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
->Press the __Register Signer__ button on the __Secure Insight on Things Setup__
+>Press the __REGISTER SIGNER__ button on the __Secure Insight on Things Setup__
 This will do the following:
 - The Signer Module will generate a certificate.
 - The Root Module will sign the Signers Certificate.
@@ -86,12 +86,13 @@ This will do the following:
 ### Registering Your AWS Thing by using JITR
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
->Press the __Register Signer__ button on the __Secure Insight on Things Setup__
+>Press the __PREPARE AWS THING__ button on the __Secure Insight on Things Setup__
 This will do the following:
-- The Signer Module will generate a certificate.
-- The Root Module will sign the Signers Certificate.
-- Registration code will be obtained from AWS.
-- Signer and Verification Certificate will be registered in to AWS.
+- The Thing will generate a certificate
+- The Signer Module will Sign the __Thing's__ certificate
+- A TLS session is stablished using the __Thing's__ __ECC508__
+- JITR takes place
+- __AWS Thing__ has been registered 
 
 > The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
 
