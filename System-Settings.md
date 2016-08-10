@@ -62,8 +62,7 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning4.png)
   
-
-
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/result.png)
 ---
 ### Troubleshooting
 If you are having trouble connecting with AWS IoT and your thing, check to make sure that each of the issues bellow are resolved.
