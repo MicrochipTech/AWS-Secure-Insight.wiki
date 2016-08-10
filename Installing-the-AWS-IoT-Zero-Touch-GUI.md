@@ -1,4 +1,4 @@
-###We will have Installers for Windows/MAC and Linux Soon
+###We will have Installers for Windows/MAC and Linux soon
 
 ###Running the __Secure Insight on Things__ GUI on your Windows System
 
