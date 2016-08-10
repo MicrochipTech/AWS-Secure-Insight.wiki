@@ -16,7 +16,9 @@ When the application starts it would open a window like the one shown below.
 - __WiFi SSID__: Enter your access point SSID.
 - __WiFi Password__: Enter your access point password.
 
->Press __Create New Thing__ Button.
+>Press __Create New Thing__ Button. 
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Tip.png) If you don't see the __Create New Thing__ Button, you will need to enlarge your window until you see it at the bottom
 
 After you have setup your End Node "The Thing", the following window will appear
 
