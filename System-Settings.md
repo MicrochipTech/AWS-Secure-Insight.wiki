@@ -26,21 +26,20 @@ After you have setup your End Node "The Thing", the following window will appear
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
 
-5. The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped with an ECC508 configured as a Root Certificate Authority (Red Label) and Signer USB dongle (Green Label). For more information about the use of a Root Certificate Authority and a Signer click [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Setting%20up%20a%20Chain%20of%20Trust).
+The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped with an ECC508 configured as a Root Certificate Authority (Red Label) and Signer USB dongle (Green Label). For more information about the use of a Root Certificate Authority and a Signer click [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Setting%20up%20a%20Chain%20of%20Trust).
 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Root.png)
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Signer.png)
 
-6. Connect the Root and Signer USB dongle to your computer. 
+>Connect the Root and Signer USB dongle to your computer. 
 
-7. Connect the G55 setup to your computer using the __Target USB Connector__, like shown in the figure below.
+>Connect the G55 setup to your computer using the __Target USB Connector__, like shown in the figure below.
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/g55-setup.png)
 
-
-On the __Secure Insight on Things__ GUI press __SCAN CONNECTIONS BUTTON__. A list of connected devices should appear as shown in the image below. 
+>On the __Secure Insight on Things__ GUI press __RE-SCAN CONNECTIONS__ button. A list of the connected devices should appear as shown in the image below. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
  
