@@ -92,8 +92,9 @@ This will do the following:
 - The Root Module will sign the Signers Certificate.
 - Registration code will be obtained from AWS.
 - Signer and Verification Certificate will be registered in to AWS.
- 
-For more information click [here]
+
+> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
+
 
 ---
 ### Troubleshooting
