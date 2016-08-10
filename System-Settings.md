@@ -82,7 +82,7 @@ This will do the following:
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/BYOC_Registration.png) 
  
-> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/BYOC%20GUI%20Process%20Explained)
+> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
 
 ---
 
@@ -100,7 +100,7 @@ This will do the following:
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/JIT_Registration.png)
 
-> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/JITR%20Process%20Explained)
+> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
 
 ---
 
@@ -123,7 +123,7 @@ To access this mode
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/ShadowView.png)
 
-> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Shadow%20View%20Process%20Explained)
+> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
 
 ---
 ### Troubleshooting
