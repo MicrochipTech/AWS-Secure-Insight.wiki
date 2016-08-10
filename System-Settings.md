@@ -1,3 +1,8 @@
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png)
+
+>Get the __Secure Insight on Things__ GUI on your Windows System. Click [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Installing-the-AWS-IoT-Zero-Touch-GUI) for instructions. 
+
 One of the first step is to configure the system settings: SSID, WIFI password, AWS IoT account credentials,...
 
 ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/Execute-tip.png)
