@@ -65,7 +65,7 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/result.png)
 >Up to this point we have everything we need to start the registration process of our Signer Certificate by using the __Bring Your Own Certificate__ feature of AWS and the registration process of our End Node "The Thing" using the __JITR__ capability of AWS. More information about __BYOC__ and __JITR__can be found [here](https://aws.amazon.com/blogs/aws/new-just-in-time-certificate-registration-for-aws-iot/)
 
-The empowerment that allows the AWS __BYOC__ and __JITR__ features to function without user intervention within the AWS IoT ecosystem relays on the advantages and capabilities that ECC508A provides. For more information click [here](http://preview.atmel.com/applications/IOT/aws-zero-touch-secure-provisioning-platform/default.aspx) 
+The empowerment that allows the AWS __BYOC__ and __JITR__ features to function without user intervention within the AWS IoT ecosystem relays on the advantages and capabilities that ECC508A provides. For more information click [here](http://www.atmel.com/applications/IOT/aws-zero-touch-secure-provisioning-platform/default.aspx) 
  
 ---
 
