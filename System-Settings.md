@@ -53,7 +53,7 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
  
-7. On the top menu go to __View__ and press __Toggle DevTools__. A Window to the right will appear. 
+>On the top menu go to __View__ and press __Toggle DevTools__. A Window to the right will appear. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning2.png)
 
