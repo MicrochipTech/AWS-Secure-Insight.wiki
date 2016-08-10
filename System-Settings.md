@@ -124,9 +124,19 @@ To access this mode
 If you are having trouble connecting with AWS IoT and your thing, check to make sure that each of the issues bellow are resolved.
 
 #### Connection Issue
-- Check that you have a valid internet connection on your network/access point.
-- Ensure that port 443 is open on your network/access point.
-- Ensure that your AWS IoT service is setup properly.
+
+During your setup of the AWS Zero Touch Development kit a connection issue may happen. If this occurs we have set up the LEDs on the OLED1 display to report different connectivity problems. Refer to the matrix below a for reference.
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/TroubleShootingMatrix.png)
+
+If any issue related to the matrix above happens, press the Reset button on the kit for it to re-try reconnecting to the AWS IoT server. 
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Tip.png)
+>Note that in order for the AWS Thing to connect the following steps need to have been completed. 
+- Registering Your Signer into AWS by using BYOC
+- Registering Your AWS Thing by using JITR
+
+>If they have not LED 3 will be blinking since AWS Thing is not able to connect to AWS IoT
 
 #### Credential Issue
 - The credentials are case sensitive.
