@@ -104,7 +104,7 @@ The __Shadow View__ will give you access to control switches and button indicato
 
  ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/ShadowView2.png)
 
-- If you press Switch LED1 on GUI LED1 on OLED1 extension board will turn on. (This will happen if AWS Thing has successfully connected and registered in to AWS IoT)
+- If you press Switch LED1 on GUI, LED1 on OLED1 extension board will turn on. (This will happen if AWS Thing has successfully connected and registered in to AWS IoT)
 - If you press push Button 1 on OLED1 Extension, Button 1 on GUI will turn on. (This will happen if AWS Thing has successfully connected and registered in to AWS IoT)
 
 To access this mode 
