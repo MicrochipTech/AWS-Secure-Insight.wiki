@@ -73,10 +73,11 @@ The empowerment that allows the AWS __BYOC__ and __JITR__ features to function w
 https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png
 >Press the __Register Signer__ button on the __Secure Insight on Things Setup__
 This will do the following:
-- The Signer Module will generate a certificate
-- The Root Module will sign the Signers Certificate
-- Registration code will be obtained from AWS
-- Signer and Verification Certificate will be registered in to AWS 
+- The Signer Module will generate a certificate.
+- The Root Module will sign the Signers Certificate.
+- Registration code will be obtained from AWS.
+- Signer and Verification Certificate will be registered in to AWS.
+ 
 For more information click [here]
 
 
