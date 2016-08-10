@@ -136,7 +136,7 @@ If any issue related to the matrix above happens, press the Reset button on the 
 - Registering Your Signer into AWS by using BYOC
 - Registering Your AWS Thing by using JITR
 
->If they have not LED 3 will be blinking since AWS Thing is not able to connect to AWS IoT
+>If they have not, LED 3 will be blinking since AWS Thing is not able to connect to AWS IoT
 
 #### Credential Issue
 - The credentials are case sensitive.
