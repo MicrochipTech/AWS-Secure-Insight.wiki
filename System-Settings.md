@@ -88,7 +88,7 @@ This will do the following:
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __PREPARE AWS THING__ button on the __Secure Insight on Things Setup__
 This will do the following:
-- The Thing will generate a certificate
+- The __Thing__ will generate a certificate
 - The Signer Module will Sign the __Thing's__ certificate
 - A TLS session is stablished using the __Thing's__ __ECC508__
 - JITR takes place
