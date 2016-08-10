@@ -22,6 +22,16 @@ After you have setup your End Node "The Thing", the following window will appear
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning.png)
 
+The __Secure Insight on Things__ menu that provide the following options 
+- Microchip Insight on Things
+  - About Insight on Things: Provides the License Information as well as the Application Version
+  - Quit: Quit Application
+-View
+  - Thing Shadow: Provides control switches and report buttons that will interact with the AWS "Thing" once it's registered and connected to AWS IoT
+  - Reload: It enables the capability of reloading the Insight on Things application.
+  - Toggle DevTools: It will enable the information console and debugging window for the __Insight on Things__ application. 
+   
+
 >Open your __AWS Zero Touch Secure Provisioning Kit__ and assemble it as shown below.
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/AWS-Zero-Touch-Secure-Provisioning-Kit.png)
