@@ -6,3 +6,4 @@
 - [System Settings](System Settings)
 - [Create a Chain of Trust](Setting up a Chain of Trust)
 - [BYOC Process Explained](BYOC GUI Process Explained)
+- [JITR Process Explained](JITR Process Explained)
