@@ -55,7 +55,7 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning2.png)
 
-8. Select __Console__.
+>Select __Console__.
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning4.png)
   
