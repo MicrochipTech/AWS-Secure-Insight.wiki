@@ -100,6 +100,10 @@ This will do the following:
 
 ### Using Shadow View to interact with AWS Thing 
 
+The __Shadow View__ will give you access to control switches and button indicators that interact with the AWS Thing. The kit comes with the OLED1 Display Board which has 3 LEDs and 3 push buttons available for interaction with the user. It also has an OLED display that could show messages (Not supported in current FW and GUI revisions).
+
+ 
+
 To access this mode 
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
