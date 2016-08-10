@@ -37,7 +37,7 @@ After you have setup your End Node "The Thing", the following window will appear
 
 7. Connect the G55 setup to your computer using the __Target USB Connector__, like shown in the figure below.
 
-  ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/g55-setup.png)
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/g55-setup.png)
 
 
 On the __Secure Insight on Things__ GUI press __SCAN CONNECTIONS BUTTON__. A list of connected devices should appear as shown in the image below. 
