@@ -70,7 +70,8 @@ The empowerment that allows the AWS __BYOC__ and __JITR__ features to function w
 ---
 
 ### Registering Your Signer into AWS by using BYOC
-https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __Register Signer__ button on the __Secure Insight on Things Setup__
 This will do the following:
 - The Signer Module will generate a certificate.
