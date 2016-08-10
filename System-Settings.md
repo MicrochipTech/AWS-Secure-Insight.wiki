@@ -63,6 +63,9 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning4.png)
   
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/result.png)
+>Up to this point we have everything we need to start the registration process of our Signer Certificate by using the __Bring Your Own Certificate__ feature of AWS and the registration process of our End Node "The Thing" using the __JITR__ capability of AWS.
+
+
 ---
 ### Troubleshooting
 If you are having trouble connecting with AWS IoT and your thing, check to make sure that each of the issues bellow are resolved.
