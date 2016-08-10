@@ -67,7 +67,10 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 
 The empowerment that allows the AWS __BYOC__ and __JITR__ features to function without user intervention within the AWS IoT ecosystem relays on the advantages and capabilities that ECC508A provides. For more information click[here] ***TODO**   
 ---
-### Registering Your Signer into AWS by using __BYOC__
+
+### Registering Your Signer into AWS by using BYOC
+
+
 ---
 ### Troubleshooting
 If you are having trouble connecting with AWS IoT and your thing, check to make sure that each of the issues bellow are resolved.
