@@ -49,4 +49,4 @@ The Signer Certificate will be registered with the AWS IoT server where it will 
 
 This device (the USB Signer dongle), also contains a private and public key pair. While the private key can't be extracted from the dongle, both the public key and the certificate can be read out by the Secure Insight GUI
 
-The Signer Intermediate CA dongle is identified by a green sticker
+The Signer Intermediate CA dongle is identified by a __green sticker__
