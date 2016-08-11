@@ -47,6 +47,6 @@ The kit also contains a USB dongle equipped with an ECC508A configured to be an 
 
 The Signer Certificate will be registered with the AWS IoT server where it will be used to verify the identity of devices.
 
-This device also contains a private and public key pair. While the private key can't be extracted from the dongle, both the public key and the certificate can be read out by the Secure Insight GUI
+This device (the USB Signer dongle), also contains a private and public key pair. While the private key can't be extracted from the dongle, both the public key and the certificate can be read out by the Secure Insight GUI
 
 The Signer Intermediate CA dongle is identified by a green sticker
