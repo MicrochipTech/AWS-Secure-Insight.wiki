@@ -43,7 +43,7 @@ The Root CA dongle is identified by a __red sticker__
 
 ## The Signer ##
 
-The kit also contains a USB dongle equipped with an ECC508A configured to be an Intermediate Certificate Authority or Signer CA. This USB dongle is used to sign devices as it would be done in production, functioning as an Intermediate Certificate Authority.
+The kit also contains a USB dongle equipped with an ECC508A configured to be an Intermediate Certificate Authority or Signer CA. This USB dongle is used to sign devices as it would be done in production.
 
 The Signer Certificate will be registered with the AWS IoT server where it will be used to verify the identity of devices.
 
