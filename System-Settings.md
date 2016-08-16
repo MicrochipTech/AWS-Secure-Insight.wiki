@@ -58,7 +58,13 @@ The __AWS Zero Touch Secure Development Kit__ comes with a USB dongle equipped w
 >On the __Secure Insight on Things__ GUI press __RE-SCAN CONNECTIONS__ button. A list of the connected devices should appear as shown in the image below. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning3.png)
- 
+
+  ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Tip.png)
+
+>__If you are using a VM for Windows__ you will need to manually passthrough the USB control to the VM.
+   
+  ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/VM%20Driver.png)
+
 >On the top menu go to __View__ and press __Toggle DevTools__. The Developer window will appear to the right. 
 
   ![](https://github.com/MicrochipTech/AWS-IoT-Zero-Touch/blob/master/documents/images/GUI-Provisioning2.png)
