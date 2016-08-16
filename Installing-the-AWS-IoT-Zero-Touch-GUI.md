@@ -10,11 +10,19 @@
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Installer_1.png)
 
 >Press Next.
+>Select where you want the application to be installed. By default is Program Files (x86).
 
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Installer_2.png)
 
-![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Tip.png)
->In order for the __AWS-Secure-Insight__ project to get clone to your Windows System it needs to be cloned into the root directory (C:\), otherwise Windows will complain do to long paths.
->This will be solved once the installers are available.
+>Press Next.
+>Confirm by pressing Next 
+>The following window will appear
 
-![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Warning.png)
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Installer_3.png)
+
+>Press __Yes__
+>An updated signed version of the installer will be uploaded soon. 
+>Press Close
+
+The AWS IoT Zero Touch GUI has been installed successfully.
 >Currently Windows 7 (32bit) is not supported. Will will update soon. 
