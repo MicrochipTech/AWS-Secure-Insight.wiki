@@ -25,4 +25,7 @@
 >Press Close
 
 The AWS IoT Zero Touch GUI has been installed successfully.
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Warning.png)
+
 >Currently Windows 7 (32bit) is not supported. Will will update soon. 
