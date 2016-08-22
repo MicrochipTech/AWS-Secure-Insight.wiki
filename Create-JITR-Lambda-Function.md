@@ -44,65 +44,68 @@ Use the AWS Lambda console to create the AWS Lambda function:
 
 
 1. Sign in to the AWS Management Console and open the AWS Lambda console at <https://console.aws.amazon.com/lambda/home?region=us-east-1>.  
-1. Choose Create an AWS Lambda function.  
-1. On the Configure function page, type a name and description for the AWS Lambda function. In Runtime, choose Node.js 4.3.  
-4. Scroll down to the AWS Lambda function code section of the page. Replace the existing code with this [sample code](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/sw/Lambda/Lamda_function.js).  
-5. Scroll down to the AWS Lambda function handler and role section of the page. For Role, choose Create a custom role. When the IAM console opens, you can create an IAM role that AWS Lambda can assume when executing the AWS Lambda function.  
-6. In the navigation pane, choose Create New Role.  
-7. For Role name, type a role name. To edit the role’s policy to give it permission to update the certificate and create and attach the policy:  
+2. Choose **Create an AWS Lambda function**.  
+3. On the **Configure function** page, type a name and description for the AWS Lambda function. In **Runtime**, choose **Node.js 4.3**.  
+4. Scroll down to the AWS **Lambda function code** section of the page. Replace the existing code with this [sample code](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/sw/Lambda/Lamda_function.js).  
+5. Scroll down to the AWS **Lambda function handler** and role section of the page.  
+For **Role**, choose **Create a custom role**. When the IAM console opens, you can create an IAM role that AWS Lambda can assume when executing the AWS Lambda function.  
+6. In the navigation pane, choose **Create New Role**.  
+7. For **Role name**, type a role name. To edit the role’s policy to give it permission to update the certificate and create and attach the policy:  
 
-    1. Choose View Policy Document.  
+    1. Choose **View Policy Document**.  
     2. Replace the policy document with the following:  
 
-    {  
-        "Version":"2012-10-17",  
-        "Statement":[  
-           {   
-               "Effect":"Allow",  
-               "Action":[    
-                   "logs:CreateLogGroup",  
-                   "logs:CreateLogStream",  
-                   "logs:PutLogEvents"  
-               ],  
-               "Resource":"arn:aws:logs:*:*:*"  
-           },  
-           {    
-               "Effect":"Allow",  
-               "Action":[    
-                   "iot:UpdateCertificate",  
-                   "iot:CreatePolicy",  
-                   "iot:AttachPrincipalPolicy"  
-               ],  
-               "Resource":"*"  
-           }  
-        ]  
-    }  
+            {  
+                "Version":"2012-10-17",  
+                "Statement":[  
+                   {   
+                       "Effect":"Allow",  
+                       "Action":[    
+                           "logs:CreateLogGroup",  
+                           "logs:CreateLogStream",  
+                           "logs:PutLogEvents"  
+                       ],  
+                       "Resource":"arn:aws:logs:*:*:*"  
+                   },  
+                   {    
+                       "Effect":"Allow",  
+                       "Action":[    
+                           "iot:UpdateCertificate",  
+                           "iot:CreatePolicy",  
+                           "iot:AttachPrincipalPolicy"  
+                       ],  
+                       "Resource":"*"  
+                   }  
+                ]  
+            }  
 
-    3. Choose Allow.  
+    3. Choose **Allow**.  
 
-8. Leave the settings on the Advanced settings page at their defaults, and choose Next.  
-9. On the Review page, choose Create function.  
+8. Leave the settings on the **Advanced settings** page at their defaults, and choose **Next**.  
+9. On the **Review** page, choose **Create function**.  
 
 ##Creating an AWS Lambda Rule
 
 Now that you have created an AWS Lambda function, you can create a rule that invokes the function.
 
-1. In the AWS IoT console, choose Create a resource.  
-2. Choose Create a rule.  
+1. In the AWS IoT console, choose **Create a resource**.  
+2. Choose **Create a rule**.  
 3. Type a name and description for the rule.  
 4. Enter the following settings for the rule:  
-SQL version: 2016-03-23-beta
-Attribute: *
-Topic filter: $aws/events/certificates/registered/<caCertificateID> Note: Replace <caCertificateId> with the ID of the registered CA certificate.  
-5. For Choose an action, choose Insert this message into a code function and execute it (AWS Lambda).  
-6. From Function name, choose your AWS Lambda function name, and then choose Add action.  
-7. Choose Create to create your AWS Lambda function.  
+**SQL version**: 2016-03-23-beta  
+**Attribute**: *  
+**Topic filter**:  
+$aws/events/certificates/registered/<caCertificateID>  
+**Note:** Replace <caCertificateId> with the ID of the registered CA certificate.  
+5. For **Choose an action**, choose **Insert this message into a code function and execute it (AWS Lambda).**
+6. From **Function name**, choose your AWS Lambda function name, and then choose Add action.  
+7. Choose **Create** to create your AWS Lambda function.  
 
 You also need to grant permissions to the AWS IoT service principal to invoke the AWS Lambda function on your behalf when the MQTT message is published on the registration topic.
 
 Note: If you created the rule through the AWS IoT console, you can skip this step. The console does this for you when you create the AWS Lambda rule.
 
-You will use the AWS Lambda AddPermission API to grant permissions:
+You will use the AWS Lambda [AddPermission](http://docs.aws.amazon.com/lambda/latest/dg/API_AddPermission.html) API to grant permissions:
 
     aws lambda add-permission --function-name <lambda-function-name> 
     --region us-east-1 --principal iot.amazonaws.com 
