@@ -110,7 +110,8 @@ This will do the following:
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/GUI_FW_Rev.png)
 
->For detail on how to update your __AWS Zero Touch Secure Development Kit__ click [here]
+>For detailed information on how to update your __AWS Zero Touch Secure Development Kit__ click [here]
+
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __PREPARE AWS THING__ button on the __Secure Insight on Things Setup__
