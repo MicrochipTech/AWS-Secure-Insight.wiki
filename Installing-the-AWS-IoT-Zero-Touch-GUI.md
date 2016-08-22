@@ -20,8 +20,8 @@
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Installer_3.png)
 
->Press __Yes__
->An updated signed version of the installer will be uploaded soon. 
+>Press __Yes__ to proceed with Installation
+
 >Press Close
 
 The AWS IoT Zero Touch GUI has been installed successfully.
