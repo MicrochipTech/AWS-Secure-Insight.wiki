@@ -174,7 +174,5 @@ If any issue related to the matrix above happens, press the Reset button on the 
 
 -If you have done the above successfully and your AWS "Thing" does not appear in your AWS account, press the RESET button on the __AWS Zero Touch Secure Provisioning Kit__.
 
--If an LED on your board is blinking that means that your AWS "Thing", was not able to connect to your AWS account. Press the RESET button on the __AWS Zero Touch Secure Provisioning Kit__, to try again.
-
 #### Credential Issue
 - The credentials are case sensitive.
