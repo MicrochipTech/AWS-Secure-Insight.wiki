@@ -22,7 +22,7 @@
 
 >Press __Yes__ to proceed with Installation
 
->Press Close
+>After process has concluded press __Close__
 
 The AWS IoT Zero Touch GUI has been installed successfully.
 
