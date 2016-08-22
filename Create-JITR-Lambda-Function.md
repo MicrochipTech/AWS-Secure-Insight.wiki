@@ -1,5 +1,3 @@
-# Create JITR Lambda Function
-
 ## Introduction
 Signing modules can be registered with AWS as a Certificate Authority (CA) using the Bring Your Own Certificate BYOC capability (see [Use Your Own Certificates](http://docs.aws.amazon.com/iot/latest/developerguide/device-certs-your-own.html#register-CA-cert)).  AWS devices that have certificates signed by this CA will be registered upon first use. 
 
