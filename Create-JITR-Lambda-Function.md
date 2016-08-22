@@ -20,11 +20,13 @@ The following is an excerpt from the blog:
 When a device attempts to connect with an X.509 certificate that is not known to AWS IoT but was signed by a CA that was registered with AWS IoT, the device certificate will be auto-registered by AWS IoT in a new PENDING_ACTIVATION state. PENDING_ACTIVATION means that the device certificate was auto-registered and is awaiting activation. Only AWS IoT can mark the status of a certificate as PENDING_ACTIVATION. If you connect with a certificate in PENDING_ACTIVATION state, a TLS handshake failure will occur because only ACTIVE certificates are authenticated with AWS IoT. For this reason, you need to change the status of the registered certificate from PENDING_ACTIVATION to ACTIVE so that it can be successfully authenticated.
 
 When AWS IoT auto-registers a certificate or when a certificate in PENDING_ACTIVATION status connects, it publishes a message to the following MQTT topic:  
+
     $aws/events/certificates/registered/<caCertificateID>
 
 where the caCertificateId is the ID of the CA certificate that issued the device certificate.
 
 The message published to this topic has the following structure:  
+
     {  
       "certificateId": "<certificateID>",  
       "caCertificateId": "<caCertificateId>",  
@@ -39,15 +41,19 @@ You can subscribe or attach any AWS IoT rule to the registration topic. The atta
 In the following example, we will create a topic rule with an AWS Lambda action on the registration topic that will activate the certificate and create and attach a policy.
 
 Use the AWS Lambda console to create the AWS Lambda function:  
+
+
 1. Sign in to the AWS Management Console and open the AWS Lambda console at <https://console.aws.amazon.com/lambda/home?region=us-east-1>.  
-2. Choose Create an AWS Lambda function.  
-3. On the Configure function page, type a name and description for the AWS Lambda function. In Runtime, choose Node.js 4.3.  
-4. Scroll down to the AWS Lambda function code section of the page. Replace the existing code with this [sample code]().  
+1. Choose Create an AWS Lambda function.  
+1. On the Configure function page, type a name and description for the AWS Lambda function. In Runtime, choose Node.js 4.3.  
+4. Scroll down to the AWS Lambda function code section of the page. Replace the existing code with this [sample code](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/sw/Lambda/Lamda_function.js).  
 5. Scroll down to the AWS Lambda function handler and role section of the page. For Role, choose Create a custom role. When the IAM console opens, you can create an IAM role that AWS Lambda can assume when executing the AWS Lambda function.  
 6. In the navigation pane, choose Create New Role.  
 7. For Role name, type a role name. To edit the role’s policy to give it permission to update the certificate and create and attach the policy:  
+
     1. Choose View Policy Document.  
     2. Replace the policy document with the following:  
+
     {  
         "Version":"2012-10-17",  
         "Statement":[  
@@ -71,13 +77,16 @@ Use the AWS Lambda console to create the AWS Lambda function:
            }  
         ]  
     }  
+
     3. Choose Allow.  
+
 8. Leave the settings on the Advanced settings page at their defaults, and choose Next.  
 9. On the Review page, choose Create function.  
 
 ##Creating an AWS Lambda Rule
 
 Now that you have created an AWS Lambda function, you can create a rule that invokes the function.
+
 1. In the AWS IoT console, choose Create a resource.  
 2. Choose Create a rule.  
 3. Type a name and description for the rule.  
@@ -94,4 +103,8 @@ You also need to grant permissions to the AWS IoT service principal to invoke th
 Note: If you created the rule through the AWS IoT console, you can skip this step. The console does this for you when you create the AWS Lambda rule.
 
 You will use the AWS Lambda AddPermission API to grant permissions:
-    aws lambda add-permission --function-name <lambda-function-name> --region us-east-1 --principal iot.amazonaws.com --source-arn <rule-arn> --source-account <your-aws-account> --statement-id Id-123 --action "lambda:InvokeFunction"
+
+    aws lambda add-permission --function-name <lambda-function-name> 
+    --region us-east-1 --principal iot.amazonaws.com 
+    --source-arn <rule-arn> --source-account <your-aws-account> 
+    --statement-id Id-123 --action "lambda:InvokeFunction"
