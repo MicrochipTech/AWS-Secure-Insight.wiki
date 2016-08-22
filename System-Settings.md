@@ -103,6 +103,15 @@ This will do the following:
 
 ### Registering Your AWS Thing by using JITR
 
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Warning.png)
+
+>In order to proceed with this step you need to make sure your FW on your __AWS Zero Touch Secure Development Kit__ is v1.0.6 or above.
+>If your FW is an earlier revision a message will appear in the GUI, like the one shown bellow.
+
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/GUI_FW_Rev.png)
+
+>For detail on how to update your __AWS Zero Touch Secure Development Kit__ click [here]
+
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __PREPARE AWS THING__ button on the __Secure Insight on Things Setup__
 This will do the following:
