@@ -84,7 +84,7 @@ The empowerment that allows the AWS __BYOC__ and __JITR__ features to function w
  
 ---
 
-### Registering Your Signing Module with AWS as a Certificate Authority using theBring Your Own Certificate  BYOC
+### Registering Your Signing Module with AWS as a Certificate Authority using the Bring Your Own Certificate  BYOC
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __REGISTER SIGNER__ button on the __Secure Insight on Things Setup__
