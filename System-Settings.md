@@ -84,7 +84,7 @@ The empowerment that allows the AWS __BYOC__ and __JITR__ features to function w
  
 ---
 
-### Registering Your Signer into AWS by using BYOC
+### Registering Your Signing Module with AWS as a Certificate Authority using theBring Your Own Certificate BYOC
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __REGISTER SIGNER__ button on the __Secure Insight on Things Setup__
@@ -103,6 +103,14 @@ This will do the following:
 
 ### Registering Your AWS Thing by using JITR
 
+>The next step is to register your AWS device that has been signed by the previous registered CA.
+
+>Before we can achieve this the following steps need to happen
+- Attach a policy to the Certificate
+- Activate the certificate
+
+The above can be done by an AWS Lambda function attached to a rule. If you need to complete these steps a detailed explanation on ow to achieve this can be found [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Creating%20the%20JITR%20Lambda%20Function)
+
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Warning.png)
 
 >In order to proceed with this step you need to make sure your FW on your __AWS Zero Touch Secure Development Kit__ is v1.0.6 or above.
@@ -111,7 +119,6 @@ This will do the following:
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/GUI_FW_Rev.png)
 
 >For detailed information on how to update your __AWS Zero Touch Secure Development Kit__ click [here]
-
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Execute-tip.png )
 >Press the __PREPARE AWS THING__ button on the __Secure Insight on Things Setup__
