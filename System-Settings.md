@@ -106,7 +106,8 @@ This will do the following:
 
 >The next step is to register your AWS device that has been signed by the previous registered CA.
 
->Before we can achieve this the following steps need to happen
+>Before we can achieve this, the following steps need to happen
+
 - Attach a policy to the Certificate
 - Activate the certificate
 
