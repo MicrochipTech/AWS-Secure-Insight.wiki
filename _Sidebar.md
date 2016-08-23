@@ -5,3 +5,4 @@
 - [Application GUI Installation](Installing the AWS IoT Zero Touch GUI)
 - [System Settings](System Settings)
 - [Create a Chain of Trust](Setting up a Chain of Trust)
+- [Creating the JITR Lambda Function](Creating the JITR Lambda Function)
