@@ -97,7 +97,8 @@ This will do the following:
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/BYOC_Registration.png) 
  
-> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. The detail explanation can be obtain [here]
+> The process involved during this step can be follow through the __Console__ window in the __Secure Insight on Things__ GUI. More information about the BYOC capability can be found [here](http://docs.aws.amazon.com/iot/latest/developerguide/device-certs-your-own.html#register-CA-cert)
+
 
 ---
 
