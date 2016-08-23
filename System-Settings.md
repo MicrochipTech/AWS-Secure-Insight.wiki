@@ -111,7 +111,7 @@ This will do the following:
 - Attach a policy to the Certificate
 - Activate the certificate
 
-The above can be done by an AWS Lambda function attached to a rule. If you need to complete these steps a detailed explanation on ow to achieve this can be found [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Creating%20the%20JITR%20Lambda%20Function)
+The above can be done by an AWS Lambda function attached to a rule. If you need to complete these steps, a detailed explanation on how to achieve this can be found [here](https://github.com/MicrochipTech/AWS-Secure-Insight/wiki/Creating%20the%20JITR%20Lambda%20Function)
 
 ![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Warning.png)
 
