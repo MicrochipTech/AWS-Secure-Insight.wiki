@@ -6,3 +6,4 @@
 - [System Settings](System Settings)
 - [Create a Chain of Trust](Setting up a Chain of Trust)
 - [Creating the JITR Lambda Function](Creating the JITR Lambda Function)
+- [AWS Zero Touch Secure Provisioning Kit FW Upgrade](AWS Zero Touch Secure Provisioning Kit FW Upgrade)
