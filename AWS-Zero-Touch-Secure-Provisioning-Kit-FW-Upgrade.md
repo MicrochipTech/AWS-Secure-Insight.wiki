@@ -4,7 +4,7 @@
 
 >Connect your UBS cable to the __EDBG USB__ Connector on your ATSAMG55 board
 
-![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Atmel_Studio_0.png)
+![](https://github.com/MicrochipTech/AWS-Secure-Insight/blob/master/documents/images/Atmel_Studio_0.jpeg)
 
 
 >Download the latest FW for your kit [here](https://github.com/MicrochipTech/AWS-Secure-Insight/tree/master/sw/FW/aws_kit_demo)
