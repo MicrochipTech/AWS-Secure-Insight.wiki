@@ -9,7 +9,7 @@
 
 >Download the latest FW for your kit [here](https://github.com/MicrochipTech/AWS-Secure-Insight/tree/master/sw/FW/aws_kit_demo)
 
->For the next process you will need to download and install Atmel Studio 7 (Build 790 or higher [here](http://www.atmel.com/tools/atmelstudio.aspx)
+>For the next process you will need to download and install Atmel Studio 7 (Build 790 or higher) [here](http://www.atmel.com/tools/atmelstudio.aspx)
 
 >Web Installer (Recommended)
 
