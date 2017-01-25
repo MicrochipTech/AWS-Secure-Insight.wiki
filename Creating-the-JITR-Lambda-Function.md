@@ -1,5 +1,5 @@
 ## Introduction
-Signing modules can be registered with AWS as a Certificate Authority (CA) using the Bring Your Own Certificate BYOC capability (see [Use Your Own Certificates](http://docs.aws.amazon.com/iot/latest/developerguide/device-certs-your-own.html#register-CA-cert)).  AWS devices that have certificates signed by this CA will be registered upon first use. 
+Signing modules can be registered with AWS as a Certificate Authority (CA) using the Bring Your Own Certificate BYOC capability (see [Use Your Own Certificates](http://docs.aws.amazon.com/iot/latest/developerguide/device-certs-your-own.html#register-CA-cert)).  AWS devices that have certificates signed by this CA will be registered upon first use.
 
 In addition to this Just-In-Time-Registration, the following is also required before the certificates can be used:
 * Attach a policy to the certificate
@@ -91,10 +91,9 @@ Now that you have created an AWS Lambda function, you can create a rule that inv
 3. Type a name and description for the rule.  
 4. Enter the following settings for the rule:  
 **SQL version**: 2016-03-23-beta  
-**Attribute**: *  
-**Topic filter**:  
-$aws/events/certificates/registered/<caCertificateID>#  
-**Note:** Replace <caCertificateId> with the ID of the registered CA certificate.  
+**Attribute**: \*  
+**Topic filter**: $aws/events/certificates/registered/#  
+Note: The # can be replaced by the ID of a registered CA certificate to restrict the rule to that certificate.
 5. For **Choose an action**, choose **Insert this message into a code function and execute it (AWS Lambda).**
 6. From **Function name**, choose your AWS Lambda function name, and then choose Add action.  
 7. Choose **Create** to create your AWS Lambda function.  
@@ -105,7 +104,7 @@ Note: If you created the rule through the AWS IoT console, you can skip this ste
 
 You will use the AWS Lambda [AddPermission](http://docs.aws.amazon.com/lambda/latest/dg/API_AddPermission.html) API to grant permissions:
 
-    aws lambda add-permission --function-name <lambda-function-name> 
+    aws lambda add-permission --function-name <lambda-function-name>
     --region us-east-1 --principal iot.amazonaws.com 
-    --source-arn <rule-arn> --source-account <your-aws-account> 
+    --source-arn <rule-arn> --source-account <your-aws-account>
     --statement-id Id-123 --action "lambda:InvokeFunction"
