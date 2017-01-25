@@ -93,7 +93,7 @@ Now that you have created an AWS Lambda function, you can create a rule that inv
 **SQL version**: 2016-03-23-beta  
 **Attribute**: *  
 **Topic filter**:  
-$aws/events/certificates/registered/<caCertificateID>  
+$aws/events/certificates/registered/<caCertificateID>#  
 **Note:** Replace <caCertificateId> with the ID of the registered CA certificate.  
 5. For **Choose an action**, choose **Insert this message into a code function and execute it (AWS Lambda).**
 6. From **Function name**, choose your AWS Lambda function name, and then choose Add action.  
