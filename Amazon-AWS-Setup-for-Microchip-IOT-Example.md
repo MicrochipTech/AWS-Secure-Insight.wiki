@@ -11,8 +11,8 @@ In order to work with the AWS IoT Zero Touch GUI and Development tools, we need 
 
 - Create a policy for the IoT registration lambda function
   - Goto IAM -> Policies -> Create Policy -> Create Your Own Policy
-    Policy Name:	AWSLambdaIotRegistration
-    Description:	Policy for the lambda function role responsible to registering IoT devices.
+    - Policy Name: AWSLambdaIotRegistration
+    - Description: Policy for the lambda function role responsible to registering IoT devices.
 
 ```
     Policy:
